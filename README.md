@@ -1,8 +1,8 @@
-# 🐾 Pet Pub — Sistema de Gerenciamento para Pet Shop
+# Pet Pub — Sistema de Gerenciamento para Pet Shop
 
 **Organização, praticidade e cuidado para quem ama seus pets!**
 
-## 📌 Sobre o projeto
+## Sobre o projeto
 
 O **Pet Pub** é um sistema desenvolvido para facilitar o gerenciamento de uma empresa do segmento de cuidados e atendimento de animais de estimação.
 
@@ -14,7 +14,7 @@ Além disso, os funcionários possuem uma área exclusiva para acompanhar a agen
 
 O principal objetivo é centralizar as informações em um único ambiente, tornando a rotina da empresa mais organizada e melhorando a experiência dos clientes.
 
-## 🎯 Objetivos do sistema
+## Objetivos do sistema
 
 - Facilitar o agendamento de serviços para os clientes.
 - Organizar os horários e atendimentos da empresa.
@@ -24,7 +24,7 @@ O principal objetivo é centralizar as informações em um único ambiente, torn
 - Ajudar os clientes a lembrarem dos próximos cuidados dos seus animais.
 - Facilitar o trabalho dos funcionários durante a rotina de atendimento.
 
-## 🐶 Principais funcionalidades
+## Principais funcionalidades
 
 ### Área do cliente
 
@@ -47,7 +47,7 @@ O principal objetivo é centralizar as informações em um único ambiente, torn
 - **Registro de ocorrências:** possibilidade de informar o motivo quando um atendimento não for realizado.
 - **Filtros:** pesquisa dos agendamentos por data e situação.
 
-## 👥 Público-alvo e personas
+## Público-alvo e personas
 
 O sistema foi planejado considerando dois tipos principais de usuários:
 
@@ -63,7 +63,7 @@ Camila tem 29 anos e trabalha como banhista e tosadora. Sua rotina envolve atend
 
 Sua principal necessidade é ter acesso rápido à agenda, consultar as informações dos pets e atualizar os atendimentos sem perder tempo.
 
-## 🔄 Como funciona o sistema?
+## Como funciona o sistema?
 
 O funcionamento do Pet Pub é dividido em duas áreas:
 
@@ -86,7 +86,7 @@ O funcionamento do Pet Pub é dividido em duas áreas:
 5. Atualiza o status do agendamento.
 6. Consulta o histórico e acompanha os atendimentos registrados.
 
-## 📋 Regras de negócio
+## Regras de negócio
 
 O sistema possui regras para manter a organização dos atendimentos e evitar problemas durante os agendamentos.
 
@@ -101,7 +101,7 @@ Entre as principais regras estão:
 - Registrar o motivo quando um atendimento for marcado como não realizado.
 - Não incluir atendimentos não realizados no histórico de cuidados do pet.
 
-## 🛠️ Tecnologias utilizadas
+## Tecnologias utilizadas
 
 O projeto foi desenvolvido utilizando tecnologias fundamentais para o desenvolvimento web:
 
@@ -112,7 +112,7 @@ O projeto foi desenvolvido utilizando tecnologias fundamentais para o desenvolvi
 
 O projeto utiliza HTML, CSS e JavaScript puros, sem a necessidade de frameworks ou ferramentas de compilação.
 
-## ▶️ Como executar o projeto
+## Como executar o projeto
 
 Para visualizar o sistema:
 
@@ -124,7 +124,7 @@ Para visualizar o sistema:
 
 **Não é necessário instalar dependências ou iniciar um servidor para executar a versão demonstrativa.**
 
-## 🔐 Contas para demonstração
+## Contas para demonstração
 
 O projeto possui contas de exemplo para facilitar a apresentação e os testes.
 
@@ -140,7 +140,7 @@ O projeto possui contas de exemplo para facilitar a apresentação e os testes.
 
 Os dados são demonstrativos e ficam armazenados no navegador por meio do LocalStorage.
 
-## ⚠️ Observações técnicas
+## Observações técnicas
 
 Esta versão do Pet Pub é um protótipo funcional desenvolvido para demonstrar as principais funcionalidades e regras de negócio da plataforma.
 
@@ -148,7 +148,7 @@ Atualmente, o armazenamento é realizado no próprio navegador, sem integração
 
 Por esse motivo, os dados e as senhas utilizados são apenas demonstrativos. Para uma utilização comercial real, será necessária a implementação de um backend, autenticação segura e banco de dados adequado.
 
-## 🚀 Considerações finais
+## Considerações finais
 
 O Pet Pub busca demonstrar como a tecnologia pode ajudar a resolver problemas comuns na organização de uma empresa de cuidados para animais.
 
