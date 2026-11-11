@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#342348" />
+    <title>Cadastrar pet | Pet Pub</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/equipe.css" />
+  </head>
+  <body>
+    <!-- Área do cliente: o menu da conta é montado por js/app.js (clientShell). -->
+    <main class="main-client" id="client-root">
+      <section class="panel wide">
+        <span class="eyebrow">Mais um membro da família</span>
+        <h1>Cadastre seu pet</h1>
+        <p>Conte um pouquinho sobre ele para prepararmos o atendimento.</p>
+        <div id="feedback"></div>
+        <form id="pet-form">
+          <div class="field">
+            <label for="nome">Nome do pet</label
+            ><input name="nome" id="nome" required maxlength="40" />
+          </div>
+          <div class="field">
+            <label for="tipo">Tipo</label
+            ><select name="tipo" id="tipo">
+              <option>Cachorro</option>
+              <option>Gato</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="raca">Raça</label
+            ><select name="raca" id="raca" required>
+              <option value="">Selecione a raça</option>
+            </select>
+          </div>
+          <div class="field" id="raca-manual-campo" hidden>
+            <label for="racaManual">Qual é a raça?</label
+            ><input
+              name="racaManual"
+              id="racaManual"
+              maxlength="60"
+              autocomplete="off"
+              placeholder="Escreva a raça, se souber"
+            />
+          </div>
+          <div class="field">
+            <label for="peso">Peso (kg)</label
+            ><input
+              name="peso"
+              id="peso"
+              inputmode="decimal"
+              autocomplete="off"
+              maxlength="9"
+              required
+              placeholder="Ex.: 4,5 kg (valor aproximado caso não saiba)"
+            />
+          </div>
+          <div class="field">
+            <label for="foto">Foto (opcional)</label
+            ><input name="foto" id="foto" type="file" accept="image/*" />
+            <div id="preview"><div class="photo-preview" aria-label="Avatar do pet">P</div></div>
+          </div>
+          <button class="btn" type="submit" style="width: 100%">Salvar pet</button>
+        </form>
+      </section>
+    </main>
+    <script src="js/racas.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
