@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#342348" />
+    <title>Cadastro da equipe | Pet Pub</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/equipe.css" />
+  </head>
+  <body>
+    <main class="auth-wrap">
+      <section class="panel">
+        <span class="eyebrow">Acesso interno</span>
+        <h1>Cadastro de funcionário</h1>
+        <p>Peça o código de acesso à gerência da loja.</p>
+        <div id="feedback"></div>
+        <form>
+          <div class="field">
+            <label for="nome">Nome completo</label><input name="nome" id="nome" required maxlength="80" autocomplete="name" />
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label><input name="email" id="email" type="email" required autocomplete="email" />
+          </div>
+          <div class="field">
+            <label for="funcao">Função na empresa</label
+            ><select name="funcao" id="funcao" required aria-describedby="funcao-dica"><option value="">Selecione a função</option></select
+            ><small class="muted" id="funcao-dica">Define quais serviços você pode atender na agenda.</small>
+          </div>
+          <div class="field">
+            <label for="senha">Senha</label><input name="senha" id="senha" type="password" minlength="8" required autocomplete="new-password" />
+          </div>
+          <div class="field">
+            <label for="codigo">Código da loja</label><input name="codigo" id="codigo" required autocomplete="off" />
+          </div>
+          <button class="btn btn-bloco" type="submit">Criar acesso</button>
+        </form>
+        <p>Já tem acesso? <a href="login.html">Entrar</a></p>
+      </section>
+    </main>
+    <script src="../js/util.js"></script>
+    <script src="../js/calendario.js"></script>
+    <script src="../js/dados.js"></script>
+    <script src="../js/racas.js"></script>
+    <script src="../js/validacoes.js"></script>
+    <script src="../js/agendamentos.js"></script>
+    <script src="../js/layout.js"></script>
+    <script src="../js/autenticacao.js"></script>
+    <script src="../js/cliente.js"></script>
+    <script src="../js/equipe.js"></script>
+    <script src="../js/app.js"></script>
+  </body>
+</html>
